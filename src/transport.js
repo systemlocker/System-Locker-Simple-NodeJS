@@ -11,7 +11,7 @@ class FetchHttpClient {
    */
   constructor(options = {}) {
     this.requestTimeoutMs = options.requestTimeoutMs ?? 15_000;
-    this.userAgent = options.userAgent ?? 'systemlocker-simple-node/2.0.0';
+    this.userAgent = options.userAgent ?? 'systemlocker-simple-node/2.1.0';
   }
 
   async _execute(method, url, { form = null, json = undefined, headers = {} } = {}) {
