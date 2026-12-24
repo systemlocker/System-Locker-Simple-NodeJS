@@ -3,6 +3,7 @@
   "version": "2.1.0",
   "description": "Official System Locker Simple client for Node.js. Performs stateless license checks over POST /auth, for software on machines you control.",
   "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://systemlocker.net/documentation/simple-auth",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/systemlocker/System-Locker-Simple-NodeJS.git"
